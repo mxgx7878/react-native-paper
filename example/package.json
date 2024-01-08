@@ -5,7 +5,7 @@
   "author": "",
   "private": true,
   "scripts": {
-    "start": "EXPO_NO_TYPESCRIPT_SETUP=1 expo start",
+    "start": "node init && EXPO_NO_TYPESCRIPT_SETUP=1 expo start",
     "android": "EXPO_NO_TYPESCRIPT_SETUP=1 expo start --android",
     "ios": "EXPO_NO_TYPESCRIPT_SETUP=1 expo start --ios",
     "web": "EXPO_NO_TYPESCRIPT_SETUP=1 expo start --web"
