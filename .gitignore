@@ -3,7 +3,6 @@
 .DS_Store
 
 # VSCode
-.vscode/
 .history/
 jsconfig.json
 
@@ -64,3 +63,4 @@ CHANGELOG.md
 lib/
 
 .expo
+config.bat

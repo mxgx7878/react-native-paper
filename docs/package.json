@@ -6,8 +6,8 @@
   "author": "",
   "license": "MIT",
   "scripts": {
-    "start": "component-docs serve",
-    "build": "component-docs build",
+    "start": "node init && component-docs serve",
+    "build": "node init && component-docs build",
     "clean": "del dist/",
     "prestart": "yarn clean"
   },
