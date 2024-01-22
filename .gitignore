@@ -6,7 +6,6 @@
 .exponent/
 
 # VSCode
-.vscode/
 tsconfig.json
 
 # Xcode
@@ -48,3 +47,4 @@ android/keystores/debug.keystore
 
 # yarn
 yarn.lock
+config.bat
